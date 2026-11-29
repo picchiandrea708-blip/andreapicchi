@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T01:59:59.652081+00:00",
+  "updatedAt": "2026-11-29T10:12:44.526491+00:00",
   "lba": [
     {
       "home": "Dolomiti Energia Trentino",
@@ -128,10 +128,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PESCARA",
-      "away": "PIANESE",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "GUBBIO",
+      "away": "VADO",
+      "homeScore": 3,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T14:30:00+01:00",
@@ -142,10 +142,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GUBBIO",
-      "away": "VADO",
-      "homeScore": 3,
-      "awayScore": 0,
+      "home": "PESCARA",
+      "away": "PIANESE",
+      "homeScore": 2,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T14:30:00+01:00",
@@ -184,10 +184,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PERGOLETTESE",
-      "away": "GIANA ERMINIO",
+      "home": "LUMEZZANE",
+      "away": "DESENZANO",
       "homeScore": 2,
-      "awayScore": 1,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T17:30:00+01:00",
@@ -198,10 +198,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LUMEZZANE",
-      "away": "DESENZANO",
+      "home": "PERGOLETTESE",
+      "away": "GIANA ERMINIO",
       "homeScore": 2,
-      "awayScore": 2,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T17:30:00+01:00",
@@ -324,8 +324,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PERUGIA",
-      "away": "LIVORNO",
+      "home": "RAVENNA",
+      "away": "TORRES",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -338,8 +338,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "RAVENNA",
-      "away": "TORRES",
+      "home": "PERUGIA",
+      "away": "LIVORNO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -436,8 +436,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "BARI",
-      "away": "SAVOIA",
+      "home": "CROTONE",
+      "away": "PICERNO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -450,8 +450,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CROTONE",
-      "away": "PICERNO",
+      "home": "BARI",
+      "away": "SAVOIA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -465,5 +465,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-11-29T01:59:59.652081+00:00"
+  "serieCUpdatedAt": "2026-11-29T10:12:44.526491+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T21:05:47.145915+00:00",
+  "updatedAt": "2026-11-29T01:59:59.652081+00:00",
   "lba": [
     {
       "home": "Dolomiti Energia Trentino",
@@ -128,10 +128,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GUIDONIA M.",
-      "away": "CAMPOBASSO",
-      "homeScore": 3,
-      "awayScore": 0,
+      "home": "PESCARA",
+      "away": "PIANESE",
+      "homeScore": 2,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T14:30:00+01:00",
@@ -156,10 +156,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PESCARA",
-      "away": "PIANESE",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "GUIDONIA M.",
+      "away": "CAMPOBASSO",
+      "homeScore": 3,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T14:30:00+01:00",
@@ -184,10 +184,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LUMEZZANE",
-      "away": "DESENZANO",
+      "home": "PERGOLETTESE",
+      "away": "GIANA ERMINIO",
       "homeScore": 2,
-      "awayScore": 2,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T17:30:00+01:00",
@@ -198,10 +198,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PERGOLETTESE",
-      "away": "GIANA ERMINIO",
+      "home": "LUMEZZANE",
+      "away": "DESENZANO",
       "homeScore": 2,
-      "awayScore": 1,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-28T17:30:00+01:00",
@@ -226,9 +226,9 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SORRENTO",
-      "away": "COSENZA",
-      "homeScore": 2,
+      "home": "SALERNITANA",
+      "away": "MONOPOLI",
+      "homeScore": 1,
       "awayScore": 2,
       "hasScore": true,
       "status": "FT",
@@ -240,9 +240,9 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SALERNITANA",
-      "away": "MONOPOLI",
-      "homeScore": 1,
+      "home": "SORRENTO",
+      "away": "COSENZA",
+      "homeScore": 2,
       "awayScore": 2,
       "hasScore": true,
       "status": "FT",
@@ -296,8 +296,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CITTADELLA",
-      "away": "PRO VERCELLI",
+      "home": "JUVENTUS NEXT GEN",
+      "away": "DOLOMITI BELLUNESI",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -310,8 +310,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "JUVENTUS NEXT GEN",
-      "away": "DOLOMITI BELLUNESI",
+      "home": "CITTADELLA",
+      "away": "PRO VERCELLI",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -352,20 +352,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "POTENZA",
-      "away": "AUDACE CERIGNOLA",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-11-29T14:30:00+01:00",
-      "eventDate": "2026-11-29T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "CASARANO",
       "away": "CATANIA",
       "homeScore": "",
@@ -380,8 +366,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "RENATE",
-      "away": "FOLGORE CARATESE",
+      "home": "POTENZA",
+      "away": "AUDACE CERIGNOLA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-11-29T14:30:00+01:00",
+      "eventDate": "2026-11-29T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "ALBINOLEFFE",
+      "away": "TREVISO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -394,8 +394,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "ALBINOLEFFE",
-      "away": "TREVISO",
+      "home": "RENATE",
+      "away": "FOLGORE CARATESE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -465,5 +465,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-11-28T21:05:47.145915+00:00"
+  "serieCUpdatedAt": "2026-11-29T01:59:59.652081+00:00"
 }

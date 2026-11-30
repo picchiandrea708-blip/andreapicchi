@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30T00:54:06.485233+00:00",
+  "updatedAt": "2026-11-30T09:45:57.151703+00:00",
   "lba": [
     {
       "home": "Dolomiti Energia Trentino",
@@ -226,20 +226,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "ALBINOLEFFE",
-      "away": "TREVISO",
-      "homeScore": 3,
-      "awayScore": 3,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-11-29T17:30:00+01:00",
-      "eventDate": "2026-11-29T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "RENATE",
       "away": "FOLGORE CARATESE",
       "homeScore": 1,
@@ -254,16 +240,16 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "VIS PESARO",
-      "away": "SAMBENEDETTESE",
-      "homeScore": 0,
-      "awayScore": 1,
+      "home": "ALBINOLEFFE",
+      "away": "TREVISO",
+      "homeScore": 3,
+      "awayScore": 3,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-29T17:30:00+01:00",
       "eventDate": "2026-11-29T17:30:00+01:00",
       "competition": "Serie C",
-      "group": "Girone B",
+      "group": "Girone A",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
     },
@@ -282,10 +268,24 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CROTONE",
-      "away": "PICERNO",
-      "homeScore": 2,
-      "awayScore": 2,
+      "home": "VIS PESARO",
+      "away": "SAMBENEDETTESE",
+      "homeScore": 0,
+      "awayScore": 1,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-11-29T17:30:00+01:00",
+      "eventDate": "2026-11-29T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "BARI",
+      "away": "SAVOIA",
+      "homeScore": 3,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-29T17:30:00+01:00",
@@ -296,10 +296,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "BARI",
-      "away": "SAVOIA",
-      "homeScore": 3,
-      "awayScore": 1,
+      "home": "CROTONE",
+      "away": "PICERNO",
+      "homeScore": 2,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-11-29T17:30:00+01:00",
@@ -339,5 +339,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-11-30T00:54:06.485233+00:00"
+  "serieCUpdatedAt": "2026-11-30T09:45:57.151703+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T23:29:19.365961+00:00",
+  "updatedAt": "2026-12-05T04:41:34.220972+00:00",
   "lba": [
     {
       "home": "Umana Reyer Venezia",
@@ -170,6 +170,20 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "CAMPOBASSO",
+      "away": "PESCARA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-05T14:30:00+01:00",
+      "eventDate": "2026-12-05T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "TORRES",
       "away": "GUBBIO",
       "homeScore": "",
@@ -186,20 +200,6 @@
     {
       "home": "SAMBENEDETTESE",
       "away": "RAVENNA",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-05T14:30:00+01:00",
-      "eventDate": "2026-12-05T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "CAMPOBASSO",
-      "away": "PESCARA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -254,20 +254,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "ALTAMURA",
-      "away": "CROTONE",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-05T17:30:00+01:00",
-      "eventDate": "2026-12-05T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "SAVOIA",
       "away": "BARLETTA",
       "homeScore": "",
@@ -294,9 +280,22 @@
       "group": "Girone C",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "ALTAMURA",
+      "away": "CROTONE",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-05T17:30:00+01:00",
+      "eventDate": "2026-12-05T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
     }
   ],
-  "lbaError": "LBA: The read operation timed out",
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-04T23:29:19.365961+00:00"
+  "serieCUpdatedAt": "2026-12-05T04:41:34.220972+00:00"
 }

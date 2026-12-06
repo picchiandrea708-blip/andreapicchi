@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T21:39:39.918878+00:00",
+  "updatedAt": "2026-12-06T02:49:12.934437+00:00",
   "lba": [
     {
       "home": "Umana Reyer Venezia",
@@ -100,20 +100,6 @@
   ],
   "serieC": [
     {
-      "home": "DOLOMITI BELLUNESI",
-      "away": "CITTADELLA",
-      "homeScore": 2,
-      "awayScore": 2,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-05T14:30:00+01:00",
-      "eventDate": "2026-12-05T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "DESENZANO",
       "away": "CARPI",
       "homeScore": 0,
@@ -128,22 +114,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "TORRES",
-      "away": "GUBBIO",
-      "homeScore": 0,
-      "awayScore": 3,
+      "home": "DOLOMITI BELLUNESI",
+      "away": "CITTADELLA",
+      "homeScore": 2,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-05T14:30:00+01:00",
       "eventDate": "2026-12-05T14:30:00+01:00",
       "competition": "Serie C",
-      "group": "Girone B",
+      "group": "Girone A",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SAMBENEDETTESE",
-      "away": "RAVENNA",
+      "home": "TORRES",
+      "away": "GUBBIO",
       "homeScore": 0,
       "awayScore": 3,
       "hasScore": true,
@@ -170,6 +156,20 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "SAMBENEDETTESE",
+      "away": "RAVENNA",
+      "homeScore": 0,
+      "awayScore": 3,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-05T14:30:00+01:00",
+      "eventDate": "2026-12-05T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "INTER UNDER 23",
       "away": "BARI",
       "homeScore": 4,
@@ -180,20 +180,6 @@
       "eventDate": "2026-12-05T14:30:00+01:00",
       "competition": "Serie C",
       "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "FORLÌ",
-      "away": "SPEZIA",
-      "homeScore": 1,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-05T17:30:00+01:00",
-      "eventDate": "2026-12-05T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
     },
@@ -212,9 +198,23 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SAVOIA",
-      "away": "BARLETTA",
-      "homeScore": 2,
+      "home": "FORLÌ",
+      "away": "SPEZIA",
+      "homeScore": 1,
+      "awayScore": 0,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-05T17:30:00+01:00",
+      "eventDate": "2026-12-05T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "CASERTANA",
+      "away": "POTENZA",
+      "homeScore": 1,
       "awayScore": 1,
       "hasScore": true,
       "status": "FT",
@@ -226,9 +226,9 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CASERTANA",
-      "away": "POTENZA",
-      "homeScore": 1,
+      "home": "SAVOIA",
+      "away": "BARLETTA",
+      "homeScore": 2,
       "awayScore": 1,
       "hasScore": true,
       "status": "FT",
@@ -296,20 +296,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "UNION BRESCIA",
-      "away": "JUVENTUS NEXT GEN",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-06T14:30:00+01:00",
-      "eventDate": "2026-12-06T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "TRENTO",
       "away": "RENATE",
       "homeScore": "",
@@ -352,6 +338,20 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "UNION BRESCIA",
+      "away": "JUVENTUS NEXT GEN",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-06T14:30:00+01:00",
+      "eventDate": "2026-12-06T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "PICERNO",
       "away": "FOGGIA",
       "homeScore": "",
@@ -380,20 +380,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LECCO",
-      "away": "OSPITALETTO F.",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-06T17:30:00+01:00",
-      "eventDate": "2026-12-06T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "ALCIONE MILANO",
       "away": "PERGOLETTESE",
       "homeScore": "",
@@ -408,8 +394,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "VADO",
-      "away": "GUIDONIA M.",
+      "home": "LECCO",
+      "away": "OSPITALETTO F.",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-06T17:30:00+01:00",
+      "eventDate": "2026-12-06T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "GROSSETO",
+      "away": "ATALANTA UNDER 23",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -422,8 +422,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GROSSETO",
-      "away": "ATALANTA UNDER 23",
+      "home": "VADO",
+      "away": "GUIDONIA M.",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -465,5 +465,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-05T21:39:39.918878+00:00"
+  "serieCUpdatedAt": "2026-12-06T02:49:12.934437+00:00"
 }

@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-07T01:18:27.001085+00:00",
+  "updatedAt": "2026-12-07T09:57:48.065970+00:00",
   "lba": [
     {
       "home": "Umana Reyer Venezia",
@@ -156,6 +156,20 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "UNION BRESCIA",
+      "away": "JUVENTUS NEXT GEN",
+      "homeScore": 2,
+      "awayScore": 0,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-06T14:30:00+01:00",
+      "eventDate": "2026-12-06T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "TRENTO",
       "away": "RENATE",
       "homeScore": 0,
@@ -184,24 +198,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "UNION BRESCIA",
-      "away": "JUVENTUS NEXT GEN",
-      "homeScore": 2,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-06T14:30:00+01:00",
-      "eventDate": "2026-12-06T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "PICERNO",
-      "away": "FOGGIA",
-      "homeScore": 2,
-      "awayScore": 0,
+      "home": "COSENZA",
+      "away": "SALERNITANA",
+      "homeScore": 1,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-06T14:30:00+01:00",
@@ -212,10 +212,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "COSENZA",
-      "away": "SALERNITANA",
-      "homeScore": 1,
-      "awayScore": 1,
+      "home": "PICERNO",
+      "away": "FOGGIA",
+      "homeScore": 2,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-06T14:30:00+01:00",
@@ -254,10 +254,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GROSSETO",
-      "away": "ATALANTA UNDER 23",
+      "home": "OSTIAMARE",
+      "away": "PINETO",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-06T17:30:00+01:00",
@@ -282,10 +282,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "OSTIAMARE",
-      "away": "PINETO",
+      "home": "GROSSETO",
+      "away": "ATALANTA UNDER 23",
       "homeScore": 0,
-      "awayScore": 2,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-06T17:30:00+01:00",
@@ -325,5 +325,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-07T01:18:27.001085+00:00"
+  "serieCUpdatedAt": "2026-12-07T09:57:48.065970+00:00"
 }

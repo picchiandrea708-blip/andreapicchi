@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T08:40:52.982762+00:00",
+  "updatedAt": "2026-12-08T20:56:42.492205+00:00",
   "lba": [
     {
       "home": "Umana Reyer Venezia",
@@ -98,22 +98,7 @@
       "sourceUrl": "https://www.legabasket.it/calendario/1/serie-a"
     }
   ],
-  "serieC": [
-    {
-      "home": "MONOPOLI",
-      "away": "GIUGLIANO",
-      "homeScore": 2,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-07T20:45:00+01:00",
-      "eventDate": "2026-12-07T20:45:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    }
-  ],
+  "serieC": [],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-08T08:40:52.982762+00:00"
+  "serieCUpdatedAt": "2026-12-08T20:56:42.492205+00:00"
 }

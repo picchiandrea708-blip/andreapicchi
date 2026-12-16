@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-15T17:00:00.163819+00:00",
+  "updatedAt": "2026-12-16T07:59:12.196349+00:00",
   "lba": [
     {
       "home": "Dolomiti Energia Trentino",
@@ -98,36 +98,7 @@
       "sourceUrl": "https://www.legabasket.it/calendario/1/serie-a"
     }
   ],
-  "serieC": [
-    {
-      "home": "BARLETTA",
-      "away": "SORRENTO",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-14T20:30:00+01:00",
-      "eventDate": "2026-12-14T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "LATINA",
-      "away": "LIVORNO",
-      "homeScore": 3,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-14T20:45:00+01:00",
-      "eventDate": "2026-12-14T20:45:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    }
-  ],
+  "serieC": [],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-15T17:00:00.163819+00:00"
+  "serieCUpdatedAt": "2026-12-16T07:59:12.196349+00:00"
 }

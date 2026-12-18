@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T08:29:18.397445+00:00",
+  "updatedAt": "2026-12-18T15:16:34.476163+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -128,8 +128,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "ALTAMURA",
-      "away": "SALERNITANA",
+      "home": "SCAFATESE",
+      "away": "SAVOIA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -142,8 +142,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SCAFATESE",
-      "away": "SAVOIA",
+      "home": "ALTAMURA",
+      "away": "SALERNITANA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -168,8 +168,92 @@
       "group": "Girone C",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "ALCIONE MILANO",
+      "away": "JUVENTUS NEXT GEN",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "TRENTO",
+      "away": "NOVARA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "PIANESE",
+      "away": "SPEZIA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "TORRES",
+      "away": "VIS PESARO",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "SORRENTO",
+      "away": "POTENZA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "COSENZA",
+      "away": "BARLETTA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-18T08:29:18.397445+00:00"
+  "serieCUpdatedAt": "2026-12-18T15:16:34.476163+00:00"
 }

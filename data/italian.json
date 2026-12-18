@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T02:08:20.034807+00:00",
+  "updatedAt": "2026-12-18T08:29:18.397445+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -100,8 +100,8 @@
   ],
   "serieC": [
     {
-      "home": "SAMBENEDETTESE",
-      "away": "OSTIAMARE",
+      "home": "GROSSETO",
+      "away": "FORLÌ",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -114,8 +114,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GROSSETO",
-      "away": "FORLÌ",
+      "home": "SAMBENEDETTESE",
+      "away": "OSTIAMARE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -171,5 +171,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-18T02:08:20.034807+00:00"
+  "serieCUpdatedAt": "2026-12-18T08:29:18.397445+00:00"
 }

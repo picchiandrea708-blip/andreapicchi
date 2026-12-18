@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T19:51:01.932922+00:00",
+  "updatedAt": "2026-12-18T23:13:24.140880+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -102,10 +102,10 @@
     {
       "home": "GROSSETO",
       "away": "FORLÌ",
-      "homeScore": 0,
-      "awayScore": 1,
+      "homeScore": 2,
+      "awayScore": 3,
       "hasScore": true,
-      "status": "LIVE",
+      "status": "FT",
       "time": "2026-12-18T20:30:00+01:00",
       "eventDate": "2026-12-18T20:30:00+01:00",
       "competition": "Serie C",
@@ -117,9 +117,9 @@
       "home": "SAMBENEDETTESE",
       "away": "OSTIAMARE",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "hasScore": true,
-      "status": "LIVE",
+      "status": "FT",
       "time": "2026-12-18T20:30:00+01:00",
       "eventDate": "2026-12-18T20:30:00+01:00",
       "competition": "Serie C",
@@ -130,24 +130,10 @@
     {
       "home": "MONOPOLI",
       "away": "PICERNO",
-      "homeScore": 0,
+      "homeScore": 2,
       "awayScore": 0,
       "hasScore": true,
-      "status": "LIVE",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "ALTAMURA",
-      "away": "SALERNITANA",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "LIVE",
+      "status": "FT",
       "time": "2026-12-18T20:30:00+01:00",
       "eventDate": "2026-12-18T20:30:00+01:00",
       "competition": "Serie C",
@@ -159,9 +145,23 @@
       "home": "SCAFATESE",
       "away": "SAVOIA",
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 1,
       "hasScore": true,
-      "status": "LIVE",
+      "status": "FT",
+      "time": "2026-12-18T20:30:00+01:00",
+      "eventDate": "2026-12-18T20:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "ALTAMURA",
+      "away": "SALERNITANA",
+      "homeScore": 0,
+      "awayScore": 2,
+      "hasScore": true,
+      "status": "FT",
       "time": "2026-12-18T20:30:00+01:00",
       "eventDate": "2026-12-18T20:30:00+01:00",
       "competition": "Serie C",
@@ -226,20 +226,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "COSENZA",
-      "away": "BARLETTA",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-19T14:30:00+01:00",
-      "eventDate": "2026-12-19T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "SORRENTO",
       "away": "POTENZA",
       "homeScore": "",
@@ -254,8 +240,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LIVORNO",
-      "away": "GUBBIO",
+      "home": "COSENZA",
+      "away": "BARLETTA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T14:30:00+01:00",
+      "eventDate": "2026-12-19T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "CAMPOBASSO",
+      "away": "REGGIANA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -268,8 +268,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CAMPOBASSO",
-      "away": "REGGIANA",
+      "home": "LIVORNO",
+      "away": "GUBBIO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -310,8 +310,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "AUDACE CERIGNOLA",
-      "away": "BARI",
+      "home": "CASERTANA",
+      "away": "CROTONE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -324,8 +324,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CASERTANA",
-      "away": "CROTONE",
+      "home": "AUDACE CERIGNOLA",
+      "away": "BARI",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -339,5 +339,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-18T19:51:01.932922+00:00"
+  "serieCUpdatedAt": "2026-12-18T23:13:24.140880+00:00"
 }

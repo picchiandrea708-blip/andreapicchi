@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T02:20:35.170854+00:00",
+  "updatedAt": "2026-12-19T08:13:18.422398+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -128,6 +128,20 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "MONOPOLI",
+      "away": "PICERNO",
+      "homeScore": 2,
+      "awayScore": 0,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-18T20:30:00+01:00",
+      "eventDate": "2026-12-18T20:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "SCAFATESE",
       "away": "SAVOIA",
       "homeScore": 1,
@@ -146,20 +160,6 @@
       "away": "SALERNITANA",
       "homeScore": 0,
       "awayScore": 2,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "MONOPOLI",
-      "away": "PICERNO",
-      "homeScore": 2,
-      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-18T20:30:00+01:00",
@@ -198,8 +198,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "TORRES",
-      "away": "VIS PESARO",
+      "home": "PIANESE",
+      "away": "SPEZIA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -212,8 +212,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PIANESE",
-      "away": "SPEZIA",
+      "home": "TORRES",
+      "away": "VIS PESARO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -254,6 +254,34 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "CAMPOBASSO",
+      "away": "REGGIANA",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T17:30:00+01:00",
+      "eventDate": "2026-12-19T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "LIVORNO",
+      "away": "GUBBIO",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-19T17:30:00+01:00",
+      "eventDate": "2026-12-19T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "PESCARA",
       "away": "LATINA",
       "homeScore": "",
@@ -282,8 +310,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LIVORNO",
-      "away": "GUBBIO",
+      "home": "AUDACE CERIGNOLA",
+      "away": "BARI",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -291,21 +319,7 @@
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "CAMPOBASSO",
-      "away": "REGGIANA",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-19T17:30:00+01:00",
-      "eventDate": "2026-12-19T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
+      "group": "Girone C",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
     },
@@ -322,22 +336,8 @@
       "group": "Girone C",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "AUDACE CERIGNOLA",
-      "away": "BARI",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-19T17:30:00+01:00",
-      "eventDate": "2026-12-19T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-19T02:20:35.170854+00:00"
+  "serieCUpdatedAt": "2026-12-19T08:13:18.422398+00:00"
 }

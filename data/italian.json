@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-19T18:38:59.001336+00:00",
+  "updatedAt": "2026-12-19T21:45:15.330688+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -16,10 +16,10 @@
     {
       "home": "APU Old Wild West Udine",
       "away": "BC Roma",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 84,
+      "awayScore": 70,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-19T20:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -28,10 +28,10 @@
     {
       "home": "Bertram Derthona Tortona",
       "away": "Longobardi Scafati Basket",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 93,
+      "awayScore": 91,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-19T20:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -40,10 +40,10 @@
     {
       "home": "Acqua S.Bernardo Cantù",
       "away": "Dolomiti Energia Trentino",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 91,
+      "awayScore": 90,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-19T20:30:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -99,76 +99,6 @@
     }
   ],
   "serieC": [
-    {
-      "home": "GROSSETO",
-      "away": "FORLÌ",
-      "homeScore": 2,
-      "awayScore": 3,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "SAMBENEDETTESE",
-      "away": "OSTIAMARE",
-      "homeScore": 0,
-      "awayScore": 1,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "ALTAMURA",
-      "away": "SALERNITANA",
-      "homeScore": 0,
-      "awayScore": 2,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "MONOPOLI",
-      "away": "PICERNO",
-      "homeScore": 2,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "SCAFATESE",
-      "away": "SAVOIA",
-      "homeScore": 1,
-      "awayScore": 1,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-18T20:30:00+01:00",
-      "eventDate": "2026-12-18T20:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
     {
       "home": "ALCIONE MILANO",
       "away": "JUVENTUS NEXT GEN",
@@ -254,12 +184,12 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "VADO",
-      "away": "PINETO",
+      "home": "CAMPOBASSO",
+      "away": "REGGIANA",
       "homeScore": 1,
-      "awayScore": 1,
+      "awayScore": 0,
       "hasScore": true,
-      "status": "Risultato ufficiale",
+      "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
@@ -273,21 +203,7 @@
       "homeScore": 1,
       "awayScore": 1,
       "hasScore": true,
-      "status": "Risultato ufficiale",
-      "time": "2026-12-19T17:30:00+01:00",
-      "eventDate": "2026-12-19T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "CAMPOBASSO",
-      "away": "REGGIANA",
-      "homeScore": 1,
-      "awayScore": 0,
-      "hasScore": true,
-      "status": "Risultato ufficiale",
+      "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
@@ -301,7 +217,21 @@
       "homeScore": 1,
       "awayScore": 0,
       "hasScore": true,
-      "status": "Risultato ufficiale",
+      "status": "FT",
+      "time": "2026-12-19T17:30:00+01:00",
+      "eventDate": "2026-12-19T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "VADO",
+      "away": "PINETO",
+      "homeScore": 1,
+      "awayScore": 1,
+      "hasScore": true,
+      "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
@@ -315,7 +245,7 @@
       "homeScore": 3,
       "awayScore": 1,
       "hasScore": true,
-      "status": "Risultato ufficiale",
+      "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
@@ -329,7 +259,7 @@
       "homeScore": 1,
       "awayScore": 0,
       "hasScore": true,
-      "status": "Risultato ufficiale",
+      "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
@@ -338,8 +268,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "DOLOMITI BELLUNESI",
-      "away": "PERGOLETTESE",
+      "home": "DESENZANO",
+      "away": "CITTADELLA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -352,8 +282,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "DESENZANO",
-      "away": "CITTADELLA",
+      "home": "DOLOMITI BELLUNESI",
+      "away": "PERGOLETTESE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -408,8 +338,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GIANA ERMINIO",
-      "away": "ARZIGNANO V.",
+      "home": "UNION BRESCIA",
+      "away": "LUMEZZANE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -422,8 +352,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "UNION BRESCIA",
-      "away": "LUMEZZANE",
+      "home": "GIANA ERMINIO",
+      "away": "ARZIGNANO V.",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -521,5 +451,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-19T18:38:59.001336+00:00"
+  "serieCUpdatedAt": "2026-12-19T21:45:15.330688+00:00"
 }

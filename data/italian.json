@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T00:10:11.097892+00:00",
+  "updatedAt": "2026-12-20T05:19:25.076486+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -184,8 +184,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LIVORNO",
-      "away": "GUBBIO",
+      "home": "CAMPOBASSO",
+      "away": "REGGIANA",
       "homeScore": 1,
       "awayScore": 0,
       "hasScore": true,
@@ -198,8 +198,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CAMPOBASSO",
-      "away": "REGGIANA",
+      "home": "PESCARA",
+      "away": "LATINA",
+      "homeScore": 1,
+      "awayScore": 1,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-19T17:30:00+01:00",
+      "eventDate": "2026-12-19T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "LIVORNO",
+      "away": "GUBBIO",
       "homeScore": 1,
       "awayScore": 0,
       "hasScore": true,
@@ -226,24 +240,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PESCARA",
-      "away": "LATINA",
-      "homeScore": 1,
+      "home": "CASERTANA",
+      "away": "CROTONE",
+      "homeScore": 3,
       "awayScore": 1,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-19T17:30:00+01:00",
-      "eventDate": "2026-12-19T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "AUDACE CERIGNOLA",
-      "away": "BARI",
-      "homeScore": 1,
-      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
@@ -254,10 +254,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CASERTANA",
-      "away": "CROTONE",
-      "homeScore": 3,
-      "awayScore": 1,
+      "home": "AUDACE CERIGNOLA",
+      "away": "BARI",
+      "homeScore": 1,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
@@ -310,34 +310,6 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "UNION BRESCIA",
-      "away": "LUMEZZANE",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-20T14:30:00+01:00",
-      "eventDate": "2026-12-20T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "GIANA ERMINIO",
-      "away": "ARZIGNANO V.",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-20T14:30:00+01:00",
-      "eventDate": "2026-12-20T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
       "home": "FOLGORE CARATESE",
       "away": "OSPITALETTO F.",
       "homeScore": "",
@@ -354,6 +326,34 @@
     {
       "home": "PRO VERCELLI",
       "away": "ALBINOLEFFE",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-20T14:30:00+01:00",
+      "eventDate": "2026-12-20T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "UNION BRESCIA",
+      "away": "LUMEZZANE",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-20T14:30:00+01:00",
+      "eventDate": "2026-12-20T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "GIANA ERMINIO",
+      "away": "ARZIGNANO V.",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -394,8 +394,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LECCO",
-      "away": "RENATE",
+      "home": "TREVISO",
+      "away": "CARPI",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -408,8 +408,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "TREVISO",
-      "away": "CARPI",
+      "home": "LECCO",
+      "away": "RENATE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -451,5 +451,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-20T00:10:11.097892+00:00"
+  "serieCUpdatedAt": "2026-12-20T05:19:25.076486+00:00"
 }

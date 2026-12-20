@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:57:54.596797+00:00",
+  "updatedAt": "2026-12-20T23:25:06.077189+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -88,10 +88,10 @@
     {
       "home": "UNA Hotels Reggio Emilia",
       "away": "Virtus Costa Bologna",
-      "homeScore": 64,
-      "awayScore": 82,
+      "homeScore": 78,
+      "awayScore": 107,
       "hasScore": true,
-      "status": "LIVE",
+      "status": "Finale",
       "time": "2026-12-20T19:30:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -142,24 +142,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "UNION BRESCIA",
-      "away": "LUMEZZANE",
+      "home": "FOLGORE CARATESE",
+      "away": "OSPITALETTO F.",
       "homeScore": 2,
       "awayScore": 1,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-20T14:30:00+01:00",
-      "eventDate": "2026-12-20T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "GIANA ERMINIO",
-      "away": "ARZIGNANO V.",
-      "homeScore": 3,
-      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T14:30:00+01:00",
@@ -184,8 +170,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "FOLGORE CARATESE",
-      "away": "OSPITALETTO F.",
+      "home": "GIANA ERMINIO",
+      "away": "ARZIGNANO V.",
+      "homeScore": 3,
+      "awayScore": 0,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-20T14:30:00+01:00",
+      "eventDate": "2026-12-20T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "UNION BRESCIA",
+      "away": "LUMEZZANE",
       "homeScore": 2,
       "awayScore": 1,
       "hasScore": true,
@@ -283,5 +283,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-20T19:57:54.596797+00:00"
+  "serieCUpdatedAt": "2026-12-20T23:25:06.077189+00:00"
 }

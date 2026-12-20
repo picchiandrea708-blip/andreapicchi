@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:19:25.076486+00:00",
+  "updatedAt": "2026-12-20T10:56:55.243039+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -128,10 +128,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PIANESE",
-      "away": "SPEZIA",
-      "homeScore": 1,
-      "awayScore": 3,
+      "home": "TORRES",
+      "away": "VIS PESARO",
+      "homeScore": 2,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-19T14:30:00+01:00",
@@ -142,10 +142,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "TORRES",
-      "away": "VIS PESARO",
-      "homeScore": 2,
-      "awayScore": 0,
+      "home": "PIANESE",
+      "away": "SPEZIA",
+      "homeScore": 1,
+      "awayScore": 3,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-19T14:30:00+01:00",
@@ -184,10 +184,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "CAMPOBASSO",
-      "away": "REGGIANA",
+      "home": "VADO",
+      "away": "PINETO",
       "homeScore": 1,
-      "awayScore": 0,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
@@ -226,30 +226,16 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "VADO",
-      "away": "PINETO",
+      "home": "CAMPOBASSO",
+      "away": "REGGIANA",
       "homeScore": 1,
-      "awayScore": 1,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-19T17:30:00+01:00",
       "eventDate": "2026-12-19T17:30:00+01:00",
       "competition": "Serie C",
       "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "CASERTANA",
-      "away": "CROTONE",
-      "homeScore": 3,
-      "awayScore": 1,
-      "hasScore": true,
-      "status": "FT",
-      "time": "2026-12-19T17:30:00+01:00",
-      "eventDate": "2026-12-19T17:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone C",
       "source": "Lega Pro",
       "sourceUrl": "https://www.seriec.com/calendario"
     },
@@ -268,8 +254,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "DOLOMITI BELLUNESI",
-      "away": "PERGOLETTESE",
+      "home": "CASERTANA",
+      "away": "CROTONE",
+      "homeScore": 3,
+      "awayScore": 1,
+      "hasScore": true,
+      "status": "FT",
+      "time": "2026-12-19T17:30:00+01:00",
+      "eventDate": "2026-12-19T17:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone C",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "DESENZANO",
+      "away": "CITTADELLA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -282,8 +282,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "DESENZANO",
-      "away": "CITTADELLA",
+      "home": "DOLOMITI BELLUNESI",
+      "away": "PERGOLETTESE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -310,6 +310,20 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
+      "home": "UNION BRESCIA",
+      "away": "LUMEZZANE",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2026-12-20T14:30:00+01:00",
+      "eventDate": "2026-12-20T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone A",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
       "home": "FOLGORE CARATESE",
       "away": "OSPITALETTO F.",
       "homeScore": "",
@@ -326,20 +340,6 @@
     {
       "home": "PRO VERCELLI",
       "away": "ALBINOLEFFE",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2026-12-20T14:30:00+01:00",
-      "eventDate": "2026-12-20T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone A",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "UNION BRESCIA",
-      "away": "LUMEZZANE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -394,8 +394,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "TREVISO",
-      "away": "CARPI",
+      "home": "LECCO",
+      "away": "RENATE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -408,8 +408,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LECCO",
-      "away": "RENATE",
+      "home": "TREVISO",
+      "away": "CARPI",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -451,5 +451,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-20T05:19:25.076486+00:00"
+  "serieCUpdatedAt": "2026-12-20T10:56:55.243039+00:00"
 }

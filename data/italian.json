@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T23:25:06.077189+00:00",
+  "updatedAt": "2026-12-21T02:35:26.150266+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -142,10 +142,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "FOLGORE CARATESE",
-      "away": "OSPITALETTO F.",
-      "homeScore": 2,
-      "awayScore": 1,
+      "home": "GIANA ERMINIO",
+      "away": "ARZIGNANO V.",
+      "homeScore": 3,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T14:30:00+01:00",
@@ -170,10 +170,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "GIANA ERMINIO",
-      "away": "ARZIGNANO V.",
-      "homeScore": 3,
-      "awayScore": 0,
+      "home": "FOLGORE CARATESE",
+      "away": "OSPITALETTO F.",
+      "homeScore": 2,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T14:30:00+01:00",
@@ -226,10 +226,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "TREVISO",
-      "away": "CARPI",
-      "homeScore": 2,
-      "awayScore": 1,
+      "home": "LECCO",
+      "away": "RENATE",
+      "homeScore": 1,
+      "awayScore": 2,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T17:30:00+01:00",
@@ -240,10 +240,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "LECCO",
-      "away": "RENATE",
-      "homeScore": 1,
-      "awayScore": 2,
+      "home": "TREVISO",
+      "away": "CARPI",
+      "homeScore": 2,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T17:30:00+01:00",
@@ -283,5 +283,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-20T23:25:06.077189+00:00"
+  "serieCUpdatedAt": "2026-12-21T02:35:26.150266+00:00"
 }

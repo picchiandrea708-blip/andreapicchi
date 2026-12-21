@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T02:35:26.150266+00:00",
+  "updatedAt": "2026-12-21T09:37:59.569682+00:00",
   "lba": [
     {
       "home": "Napoli Basketball",
@@ -100,10 +100,10 @@
   ],
   "serieC": [
     {
-      "home": "DOLOMITI BELLUNESI",
-      "away": "PERGOLETTESE",
+      "home": "DESENZANO",
+      "away": "CITTADELLA",
       "homeScore": 0,
-      "awayScore": 0,
+      "awayScore": 1,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T12:30:00+01:00",
@@ -114,10 +114,10 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "DESENZANO",
-      "away": "CITTADELLA",
+      "home": "DOLOMITI BELLUNESI",
+      "away": "PERGOLETTESE",
       "homeScore": 0,
-      "awayScore": 1,
+      "awayScore": 0,
       "hasScore": true,
       "status": "FT",
       "time": "2026-12-20T12:30:00+01:00",
@@ -170,8 +170,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "FOLGORE CARATESE",
-      "away": "OSPITALETTO F.",
+      "home": "UNION BRESCIA",
+      "away": "LUMEZZANE",
       "homeScore": 2,
       "awayScore": 1,
       "hasScore": true,
@@ -184,8 +184,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "UNION BRESCIA",
-      "away": "LUMEZZANE",
+      "home": "FOLGORE CARATESE",
+      "away": "OSPITALETTO F.",
       "homeScore": 2,
       "awayScore": 1,
       "hasScore": true,
@@ -283,5 +283,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-21T02:35:26.150266+00:00"
+  "serieCUpdatedAt": "2026-12-21T09:37:59.569682+00:00"
 }

@@ -1,13 +1,13 @@
 {
-  "updatedAt": "2026-12-26T18:19:45.023645+00:00",
+  "updatedAt": "2026-12-26T22:08:22.485553+00:00",
   "lba": [
     {
       "home": "Virtus Costa Bologna",
       "away": "Bertram Derthona Tortona",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 109,
+      "awayScore": 104,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-26T20:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -16,10 +16,10 @@
     {
       "home": "Tezenis Verona",
       "away": "Umana Reyer Venezia",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 90,
+      "awayScore": 79,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-26T20:30:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -100,5 +100,5 @@
   ],
   "serieC": [],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-26T18:19:45.023645+00:00"
+  "serieCUpdatedAt": "2026-12-26T22:08:22.485553+00:00"
 }

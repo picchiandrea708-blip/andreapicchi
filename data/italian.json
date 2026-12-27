@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T07:51:03.967839+00:00",
+  "updatedAt": "2026-12-27T14:56:14.434247+00:00",
   "lba": [
     {
       "home": "Virtus Costa Bologna",
@@ -28,10 +28,10 @@
     {
       "home": "BC Roma",
       "away": "Acqua S.Bernardo Cantù",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 94,
+      "awayScore": 89,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-27T12:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -40,10 +40,10 @@
     {
       "home": "APU Old Wild West Udine",
       "away": "Napoli Basketball",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 85,
+      "awayScore": 97,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-27T12:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -100,5 +100,5 @@
   ],
   "serieC": [],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-27T07:51:03.967839+00:00"
+  "serieCUpdatedAt": "2026-12-27T14:56:14.434247+00:00"
 }

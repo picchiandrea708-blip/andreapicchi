@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T14:56:14.434247+00:00",
+  "updatedAt": "2026-12-27T19:38:24.013599+00:00",
   "lba": [
     {
       "home": "Virtus Costa Bologna",
@@ -52,10 +52,10 @@
     {
       "home": "Armani Olimpia Milano",
       "away": "Maxima Roma",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 97,
+      "awayScore": 96,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-27T16:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -64,10 +64,10 @@
     {
       "home": "Pallacanestro Trieste",
       "away": "Dolomiti Energia Trentino",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 85,
+      "awayScore": 78,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-27T17:00:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -76,10 +76,10 @@
     {
       "home": "Openjobmetis Varese",
       "away": "Nutribullet Treviso Basket",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 88,
+      "awayScore": 92,
+      "hasScore": true,
+      "status": "Finale",
       "time": "2026-12-27T17:30:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -88,10 +88,10 @@
     {
       "home": "Longobardi Scafati Basket",
       "away": "UNA Hotels Reggio Emilia",
-      "homeScore": 0,
-      "awayScore": 0,
-      "hasScore": false,
-      "status": "In programma",
+      "homeScore": 97,
+      "awayScore": 100,
+      "hasScore": true,
+      "status": "LIVE",
       "time": "2026-12-27T18:30:00.000+01:00",
       "competition": "Serie A LBA",
       "source": "LBA",
@@ -100,5 +100,5 @@
   ],
   "serieC": [],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2026-12-27T14:56:14.434247+00:00"
+  "serieCUpdatedAt": "2026-12-27T19:38:24.013599+00:00"
 }

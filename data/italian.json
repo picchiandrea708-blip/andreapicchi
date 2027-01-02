@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-02T01:36:45.605174+00:00",
+  "updatedAt": "2027-01-02T08:29:04.729980+00:00",
   "lba": [
     {
       "home": "Armani Olimpia Milano",
@@ -114,8 +114,22 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "PIANESE",
-      "away": "CAMPOBASSO",
+      "home": "SPEZIA",
+      "away": "GROSSETO",
+      "homeScore": "",
+      "awayScore": "",
+      "hasScore": false,
+      "status": "In programma",
+      "time": "2027-01-02T14:30:00+01:00",
+      "eventDate": "2027-01-02T14:30:00+01:00",
+      "competition": "Serie C",
+      "group": "Girone B",
+      "source": "Lega Pro",
+      "sourceUrl": "https://www.seriec.com/calendario"
+    },
+    {
+      "home": "FORLÌ",
+      "away": "SAMBENEDETTESE",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -142,22 +156,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SPEZIA",
-      "away": "GROSSETO",
-      "homeScore": "",
-      "awayScore": "",
-      "hasScore": false,
-      "status": "In programma",
-      "time": "2027-01-02T14:30:00+01:00",
-      "eventDate": "2027-01-02T14:30:00+01:00",
-      "competition": "Serie C",
-      "group": "Girone B",
-      "source": "Lega Pro",
-      "sourceUrl": "https://www.seriec.com/calendario"
-    },
-    {
-      "home": "FORLÌ",
-      "away": "SAMBENEDETTESE",
+      "home": "PIANESE",
+      "away": "CAMPOBASSO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -198,8 +198,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "MONOPOLI",
-      "away": "ALTAMURA",
+      "home": "SAVOIA",
+      "away": "PICERNO",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -212,8 +212,8 @@
       "sourceUrl": "https://www.seriec.com/calendario"
     },
     {
-      "home": "SAVOIA",
-      "away": "PICERNO",
+      "home": "MONOPOLI",
+      "away": "ALTAMURA",
       "homeScore": "",
       "awayScore": "",
       "hasScore": false,
@@ -241,5 +241,5 @@
     }
   ],
   "serieCSource": "Lega Pro",
-  "serieCUpdatedAt": "2027-01-02T01:36:45.605174+00:00"
+  "serieCUpdatedAt": "2027-01-02T08:29:04.729980+00:00"
 }
